@@ -24,4 +24,4 @@ Open `index.html` in a browser.
 
 - Images are stored in `assets/images/`.
 - The site is static HTML and CSS.
-- No generated files, build artifacts, or local system files should be committed.
+- Build artifacts and local system files should not be committed.
